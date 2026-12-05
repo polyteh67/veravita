@@ -3,6 +3,7 @@
 # Лекции кратко
 — [ **1 лекция**](https://disk.yandex.ru/i/nyyk4Hu6jH45TQ)
 — [ **2 лекция**](https://github.com/polyteh67/veravita/blob/main/lecture-2-short%20(1).md)
+— [ **3 лекция**](https://github.com/polyteh67/veravita/blob/main/3_lec.md)
 
 # Термины
 - [**1 лекция термины**](https://github.com/polyteh67/veravita/blob/main/lecture-1-terms.md)
