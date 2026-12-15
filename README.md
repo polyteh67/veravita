@@ -7,6 +7,8 @@
 
 — [ **3 лекция**](https://github.com/polyteh67/veravita/blob/main/3_lec.md)
 
+— [ **4 лекция**](https://github.com/polyteh67/veravita/blob/main/4_lec.md)
+
 # Термины
 - [**1 лекция термины**](https://github.com/polyteh67/veravita/blob/main/lecture-1-terms.md)
 - [**2 лекция термины**](https://github.com/polyteh67/veravita/blob/main/lecture-2-terms%20(1).md)
